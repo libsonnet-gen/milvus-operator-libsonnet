@@ -1,0 +1,10 @@
+{
+  "description": "milvus-operator jsonnet library",
+  "groups": "milvus.io",
+  "discover": {
+    "type": "github",
+    "repo": "https://github.com/zilliztech/milvus-operator",
+    "crdPath": "config/crd/bases",
+    "versionLimit": 4
+  }
+}
